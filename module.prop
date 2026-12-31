@@ -1,0 +1,6 @@
+id=vice_esp_zygisk
+name=Vice Online ESP
+version=v1.0
+versionCode=1
+author=You
+description=ESP overlay for com.jarvigames.viceonline
