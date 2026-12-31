@@ -50,7 +50,7 @@ str TMP_REG_0, [sp, #(1 * 8)]
 // call convention: x0 = register context, x1 = interceptor entry
 mov x0, sp
 ldr x1, [sp, #(2 * 8 + 2 * 8 + 30 * 8 + 8 * 16)]
-adrp TMP_REG_0, cdecl(common_closure_bridge_handler):pg_hi21:
+adrp TMP_REG_0, :pg_hi21:common_closure_bridge_handler
 add TMP_REG_0, TMP_REG_0, cdecl(common_closure_bridge_handler):pg_hi21:OFF
 blr TMP_REG_0
 
